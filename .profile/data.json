@@ -1,5 +1,5 @@
 {
- "key": "2d581d69",
+ "key": "cbda1093",
  "stars": 1,
  "contributions": 42,
  "repos": 7,
@@ -97,9 +97,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
