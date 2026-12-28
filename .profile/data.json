@@ -1,5 +1,5 @@
 {
- "key": "cafaa16d",
+ "key": "23a3724c",
  "stars": 1,
  "contributions": 30,
  "repos": 7,
@@ -97,9 +97,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
